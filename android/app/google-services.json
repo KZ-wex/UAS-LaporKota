@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "848493908509",
+    "project_id": "tugasmopro-13868221-1f006",
+    "storage_bucket": "tugasmopro-13868221-1f006.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848493908509:android:0cc6420e89ffa5792eacf4",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848493908509-7jpc7sfabkb8r26ms2ko1148r8sauapr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo7rEfAuma2kX2p6K7HzhexrqxHFMlOVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848493908509-7jpc7sfabkb8r26ms2ko1148r8sauapr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

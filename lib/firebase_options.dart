@@ -23,20 +23,11 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -50,20 +41,47 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDH0mCSrY0U-keLn1seiqXZrAmWOk5ojBI',
-    appId: '1:367532992143:web:04a3ab8b9132c87c9d72fa',
-    messagingSenderId: '367532992143',
-    projectId: 'tugasmobileprogramming',
-    authDomain: 'tugasmobileprogramming.firebaseapp.com',
-    storageBucket: 'tugasmobileprogramming.firebasestorage.app',
-    measurementId: 'G-07QKZF65MK',
+    apiKey: 'AIzaSyA_pVkkGZXzEQ3rxElDvXhYGb1UGQGq6yY',
+    appId: '1:848493908509:web:dbed904a7d87badb2eacf4',
+    messagingSenderId: '848493908509',
+    projectId: 'tugasmopro-13868221-1f006',
+    authDomain: 'tugasmopro-13868221-1f006.firebaseapp.com',
+    storageBucket: 'tugasmopro-13868221-1f006.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCxXxYFXG5KVgKVxpda2l3NY1lpDdAc-WM',
-    appId: '1:367532992143:android:4a2fa55520f3ea509d72fa',
-    messagingSenderId: '367532992143',
-    projectId: 'tugasmobileprogramming',
-    storageBucket: 'tugasmobileprogramming.firebasestorage.app',
+    apiKey: 'AIzaSyBo7rEfAuma2kX2p6K7HzhexrqxHFMlOVs',
+    appId: '1:848493908509:android:0cc6420e89ffa5792eacf4',
+    messagingSenderId: '848493908509',
+    projectId: 'tugasmopro-13868221-1f006',
+    storageBucket: 'tugasmopro-13868221-1f006.firebasestorage.app',
   );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyBnip6tiKby2eLS0N4IokKnK-gvUEja4gs',
+    appId: '1:848493908509:ios:01fad62fab9cac7d2eacf4',
+    messagingSenderId: '848493908509',
+    projectId: 'tugasmopro-13868221-1f006',
+    storageBucket: 'tugasmopro-13868221-1f006.firebasestorage.app',
+    iosBundleId: 'com.example.myapp',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyBnip6tiKby2eLS0N4IokKnK-gvUEja4gs',
+    appId: '1:848493908509:ios:01fad62fab9cac7d2eacf4',
+    messagingSenderId: '848493908509',
+    projectId: 'tugasmopro-13868221-1f006',
+    storageBucket: 'tugasmopro-13868221-1f006.firebasestorage.app',
+    iosBundleId: 'com.example.myapp',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyB5Bi_MQD5Rzy4bA2zqoeISYT7p8_maYQE',
+    appId: '1:848493908509:web:a5c3b47e0d89de672eacf4',
+    messagingSenderId: '848493908509',
+    projectId: 'tugasmopro-13868221-1f006',
+    authDomain: 'tugasmopro-13868221-1f006.firebaseapp.com',
+    storageBucket: 'tugasmopro-13868221-1f006.firebasestorage.app',
+  );
+
 }

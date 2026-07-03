@@ -1,56 +1,31 @@
-import 'package:flutter/material.dart';
-import 'package:firebase_core/firebase_core.dart';
-import 'package:latihan1/pages/home_page.dart';
-import 'firebase_options.dart';
-import 'package:salomon_bottom_bar/salomon_bottom_bar.dart';
-import 'pages/profile_page.dart';
+import "package:flutter/material.dart";
+import "package:firebase_core/firebase_core.dart";
+import "firebase_options.dart";
+import 'pages/login_page.dart'; // Mengarah ke file login baru
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  // Menginisialisasi Firebase menggunakan file config yang sudah ada di projectmu
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
-  runApp(const LinkedInApp());
+  runApp(const MyApp());
 }
 
-class LinkedInApp extends StatefulWidget {
-  const LinkedInApp({super.key});
-
-  @override
-  State<LinkedInApp> createState() => _LinkedInAppState();
-}
-
-class _LinkedInAppState extends State<LinkedInApp> {
-  int _currentIndex = 0;
-
-  final List<Widget> _pages = [
-    const HomePage(),
-    const ProfilePage(),
-  ];
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'LaporKota',
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        body: _pages[_currentIndex],
-        bottomNavigationBar: SalomonBottomBar(
-          currentIndex: _currentIndex,
-          onTap: (i) => setState(() => _currentIndex = i),
-          items: [
-            SalomonBottomBarItem(
-              icon: const Icon(Icons.home),
-              title: const Text("Beranda"),
-              selectedColor: Colors.blue,
-            ),
-            SalomonBottomBarItem(
-              icon: const Icon(Icons.person),
-              title: const Text("Profil"),
-              selectedColor: Colors.blue,
-            ),
-          ],
-        ),
+      theme: ThemeData(
+        // Menggunakan tema warna Navy Blue sesuai konsep kita
+        primarySwatch: Colors.blue,
+        primaryColor: const Color(0xFF0D47A1), 
       ),
+      home: const LoginPage(), // Halaman pertama kali aplikasi dibuka
     );
   }
 }
